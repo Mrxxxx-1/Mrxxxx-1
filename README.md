@@ -11,8 +11,8 @@
 
 ## 📊 GitHub Stats
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=Mrxxxx-1&show_icons=true&rank_icon=github&hide=stars" />
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+  <img height=200 align="center" src="https://streak-stats.demolab.com?user=Mrxxxx-1" />
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Mrxxxx-1&layout=compact&langs_count=8&card_width=320" />
